@@ -3,6 +3,7 @@ import { provideRouter } from '@angular/router';
 import { routes } from './app.routes';
 import { provideHttpClient, withInterceptors } from '@angular/common/http';
 import { jwtInterceptor } from './core/auth/jwt.interceptor';
+import { vercelDemoInterceptor } from './core/interceptors/vercel-demo.interceptor';
 import { provideIcons } from '@ng-icons/core';
 import { 
   lucideListTodo, 
@@ -28,7 +29,7 @@ import {
 export const appConfig: ApplicationConfig = {
   providers: [
     provideRouter(routes),
-    provideHttpClient(withInterceptors([jwtInterceptor])),
+    provideHttpClient(withInterceptors([jwtInterceptor, vercelDemoInterceptor])),
     provideIcons({ 
       lucideListTodo, 
       lucideShoppingBag, 
