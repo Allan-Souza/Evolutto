@@ -75,6 +75,11 @@ input, select {
   transition: var(--transition);
 }
 
+select option {
+  background-color: #111827;
+  color: var(--text-primary);
+}
+
 input:focus, select:focus {
   border-color: var(--primary-color);
   background: rgba(255,255,255,0.1);

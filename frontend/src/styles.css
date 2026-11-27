@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
 
 :root {
+  color-scheme: dark;
   /* Color Palette - Dark Mode Premium */
   --bg-color: #0b0f19;
   --surface-color: rgba(255, 255, 255, 0.04);
@@ -46,6 +47,11 @@ body {
   -webkit-font-smoothing: antialiased;
   min-height: 100vh;
   overflow-x: hidden;
+}
+
+select option {
+  background-color: #111827;
+  color: var(--text-primary);
 }
 
 app-root {
